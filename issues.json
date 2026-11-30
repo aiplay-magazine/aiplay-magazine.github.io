@@ -1,6 +1,29 @@
 {
   "issues": [
     {
+      "number": 3,
+      "id": "03",
+      "title": "Полночь",
+      "date": "2026-11",
+      "date_label": "Ноябрь 2026",
+      "theme": "GTA 6 вышла — рекорд за сутки и индустрия, которая считает потери",
+      "pages": 100,
+      "page_size": [
+        1586,
+        2244
+      ],
+      "cover": "issues/03/cover.webp",
+      "page_url": "issues/03/pages/{nnn}.webp",
+      "rev": "3944ce1f5474",
+      "reader": "read.html?issue=03",
+      "pdf": {
+        "url": "https://github.com/aiplay-magazine/aiplay-magazine.github.io/releases/download/issue-03/aiplay-03-polnoch.pdf",
+        "name": "aiplay-03-polnoch.pdf",
+        "bytes": 214166791
+      },
+      "published": "2026-11-30"
+    },
+    {
       "number": 2,
       "id": "02",
       "title": "Канун",
@@ -47,5 +70,5 @@
       "published": "2026-10-13"
     }
   ],
-  "updated": "2026-11-01T21:37:27.732Z"
+  "updated": "2026-11-30T13:46:11.747Z"
 }
