@@ -1,6 +1,29 @@
 {
   "issues": [
     {
+      "number": 4,
+      "id": "04",
+      "title": "Последний день",
+      "date": "2026-12",
+      "date_label": "Декабрь 2026",
+      "theme": "31 декабря индустрия закрывает год: 14 666 увольнений, 203 закрытые студии — и рекорд GTA 6",
+      "pages": 152,
+      "page_size": [
+        1586,
+        2244
+      ],
+      "cover": "issues/04/cover.webp",
+      "page_url": "issues/04/pages/{nnn}.webp",
+      "rev": "291e84e242fe",
+      "reader": "read.html?issue=04",
+      "pdf": {
+        "url": "https://github.com/aiplay-magazine/aiplay-magazine.github.io/releases/download/issue-04/aiplay-04-posledniy-den.pdf",
+        "name": "aiplay-04-posledniy-den.pdf",
+        "bytes": 360575546
+      },
+      "published": "2026-12-31"
+    },
+    {
       "number": 3,
       "id": "03",
       "title": "Полночь",
@@ -70,5 +93,5 @@
       "published": "2026-10-13"
     }
   ],
-  "updated": "2026-11-30T13:46:11.747Z"
+  "updated": "2026-12-31T16:08:44.834Z"
 }
